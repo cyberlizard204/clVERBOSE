@@ -1,0 +1,2 @@
+# clVERBOSE
+cyberlizard WORDPROCESSING solution
